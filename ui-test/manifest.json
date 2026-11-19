@@ -1,0 +1,64 @@
+{
+  "host": "dualtran-raycast",
+  "version": "0.1.0",
+  "adapter": "windowsGui",
+  "adapterConfig": {
+    "windowTitle": "Raycast host"
+  },
+  "surfaces": [
+    {
+      "id": "settings.provider",
+      "kind": "select",
+      "label": "AI provider",
+      "location": "Raycast host",
+      "status": "blocked",
+      "blockedReason": "Out of scope by user decision (2026-11-19): no macOS available. Kept visible so it cannot be mistaken for covered."
+    },
+    {
+      "id": "settings.targetLanguage",
+      "kind": "select",
+      "label": "Target language",
+      "location": "Raycast host",
+      "status": "blocked",
+      "blockedReason": "Out of scope by user decision (2026-11-19): no macOS available. Kept visible so it cannot be mistaken for covered."
+    },
+    {
+      "id": "settings.model",
+      "kind": "select",
+      "label": "Model",
+      "location": "Raycast host",
+      "status": "blocked",
+      "blockedReason": "Out of scope by user decision (2026-11-19): no macOS available. Kept visible so it cannot be mistaken for covered."
+    },
+    {
+      "id": "settings.endpoint",
+      "kind": "select",
+      "label": "API base URL",
+      "location": "Raycast host",
+      "status": "blocked",
+      "blockedReason": "Out of scope by user decision (2026-11-19): no macOS available. Kept visible so it cannot be mistaken for covered."
+    },
+    {
+      "id": "settings.reasoning",
+      "kind": "select",
+      "label": "Reasoning depth",
+      "location": "Raycast host",
+      "status": "blocked",
+      "blockedReason": "Out of scope by user decision (2026-11-19): no macOS available. Kept visible so it cannot be mistaken for covered."
+    }
+  ],
+  "functions": [
+    {
+      "id": "translate.document",
+      "label": "Translate a document or page",
+      "entry": "Raycast host",
+      "expected": "The document is translated in place",
+      "status": "blocked",
+      "blockedReason": "Out of scope by user decision (2026-11-19): no macOS available. Kept visible so it cannot be mistaken for covered."
+    }
+  ],
+  "rubrics": {},
+  "scenarios": [
+    "cloud-baseline"
+  ]
+}
